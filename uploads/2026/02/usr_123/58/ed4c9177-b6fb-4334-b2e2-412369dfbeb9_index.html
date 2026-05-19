@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santhipu: Mini Groups Feature</title>
+    <style>
+        :root {
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-mono: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+
+  --space-0: 0;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04),
+    0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04),
+    0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.03);
+
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+
+    --color-bg-1: rgba(29, 78, 216, 0.15);
+    --color-bg-2: rgba(180, 83, 9, 0.15);
+    --color-bg-3: rgba(21, 128, 61, 0.15);
+    --color-bg-4: rgba(185, 28, 28, 0.15);
+    --color-bg-5: rgba(107, 33, 168, 0.15);
+    --color-bg-6: rgba(194, 65, 12, 0.15);
+    --color-bg-7: rgba(190, 24, 93, 0.15);
+    --color-bg-8: rgba(8, 145, 178, 0.15);
+
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+    --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+    --color-select-caret: rgba(var(--color-gray-200-rgb), 0.8);
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2')
+    format('woff2');
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-family-base);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.presentation-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.slide-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-32);
+  overflow-y: auto;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  max-width: 1000px;
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity var(--duration-normal) var(--ease-standard),
+              transform var(--duration-normal) var(--ease-standard);
+}
+
+.slide.active {
+  display: block;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slide-content {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-32);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-card-border);
+}
+
+.slide-title {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-16);
+  color: var(--color-primary);
+  text-align: center;
+}
+
+.slide-subtitle {
+  font-size: var(--font-size-xl);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-bottom: var(--space-32);
+}
+
+.slide-description {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-normal);
+  color: var(--color-text);
+  margin-bottom: var(--space-24);
+  text-align: center;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-24);
+}
+
+.feature-card {
+  background: var(--color-bg-1);
+  padding: var(--space-16);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-card-border);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-12);
+  transition: transform var(--duration-fast) var(--ease-standard),
+              box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.feature-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.feature-icon {
+  font-size: var(--font-size-2xl);
+  flex-shrink: 0;
+}
+
+.feature-text {
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  color: var(--color-text);
+}
+
+.benefits-list {
+  list-style: none;
+  margin-top: var(--space-24);
+}
+
+.benefit-item {
+  background: var(--color-bg-3);
+  padding: var(--space-16);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-12);
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  border: 1px solid var(--color-card-border);
+}
+
+.benefit-icon {
+  font-size: var(--font-size-2xl);
+  color: var(--color-success);
+}
+
+.benefit-text {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+.use-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-20);
+  margin-top: var(--space-24);
+}
+
+.use-case-card {
+  background: var(--color-bg-2);
+  padding: var(--space-20);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  border: 1px solid var(--color-card-border);
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.use-case-card:hover {
+  transform: scale(1.05);
+}
+
+.use-case-icon {
+  font-size: 48px;
+  margin-bottom: var(--space-12);
+}
+
+.use-case-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-8);
+  color: var(--color-text);
+}
+
+.use-case-description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-normal);
+}
+
+.admin-list {
+  list-style: none;
+  margin-top: var(--space-24);
+}
+
+.admin-item {
+  background: var(--color-bg-5);
+  padding: var(--space-16);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-12);
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  border: 1px solid var(--color-card-border);
+}
+
+.admin-icon {
+  font-size: var(--font-size-2xl);
+}
+
+.admin-text {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+.summary-box {
+  background: var(--color-bg-8);
+  padding: var(--space-24);
+  border-radius: var(--radius-lg);
+  margin-top: var(--space-24);
+  border: 1px solid var(--color-card-border);
+}
+
+.summary-text {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-normal);
+  margin-bottom: var(--space-20);
+  color: var(--color-text);
+}
+
+.key-points {
+  list-style: none;
+}
+
+.key-point {
+  padding: var(--space-12);
+  margin-bottom: var(--space-8);
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.key-point-icon {
+  color: var(--color-success);
+  font-size: var(--font-size-xl);
+}
+
+.key-point-text {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+/* Mobile Messenger Mockup Styles */
+.messenger-mockup {
+  max-width: 400px;
+  margin: var(--space-24) auto;
+  background: var(--color-surface);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  border: 8px solid var(--color-text);
+}
+
+.messenger-header {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  padding: var(--space-16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.messenger-header-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.back-button {
+  font-size: var(--font-size-xl);
+  cursor: pointer;
+}
+
+.group-info h3 {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+}
+
+.group-info p {
+  font-size: var(--font-size-xs);
+  opacity: 0.9;
+}
+
+.messenger-header-right {
+  font-size: var(--font-size-xl);
+}
+
+.mini-groups-section {
+  background: var(--color-background);
+  padding: var(--space-12);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mini-groups-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-8);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mini-groups-list {
+  display: flex;
+  gap: var(--space-8);
+  overflow-x: auto;
+  padding-bottom: var(--space-8);
+}
+
+.mini-group-chip {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-full);
+  padding: var(--space-8) var(--space-16);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+  white-space: nowrap;
+  font-size: var(--font-size-sm);
+}
+
+.mini-group-chip:hover {
+  background: var(--color-secondary-hover);
+  transform: scale(1.05);
+}
+
+.mini-group-chip.active {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border-color: var(--color-primary);
+}
+
+.mini-group-chip.selected {
+  background: var(--color-bg-3);
+  border-color: var(--color-success);
+  border-width: 2px;
+}
+
+.active-indicator {
+  width: 8px;
+  height: 8px;
+  background: #10b981;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.mini-group-name {
+  font-weight: var(--font-weight-medium);
+}
+
+.mini-group-count {
+  font-size: var(--font-size-xs);
+  opacity: 0.7;
+}
+
+.create-mini-group-btn {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border: none;
+  border-radius: var(--radius-full);
+  padding: var(--space-8) var(--space-16);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard);
+  margin-top: var(--space-8);
+  width: 100%;
+}
+
+.create-mini-group-btn:hover {
+  background: var(--color-primary-hover);
+}
+
+.chat-area {
+  background: var(--color-background);
+  padding: var(--space-16);
+  min-height: 300px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  background: var(--color-surface);
+  padding: var(--space-12);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-12);
+  max-width: 85%;
+  box-shadow: var(--shadow-sm);
+}
+
+.chat-message.sent {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  margin-left: auto;
+}
+
+.message-sender {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-4);
+  color: var(--color-primary);
+}
+
+.chat-message.sent .message-sender {
+  color: var(--color-btn-primary-text);
+  opacity: 0.9;
+}
+
+.message-text {
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-normal);
+}
+
+.message-time {
+  font-size: var(--font-size-xs);
+  opacity: 0.7;
+  margin-top: var(--space-4);
+  text-align: right;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  background: var(--color-surface);
+  padding: var(--space-24);
+  border-radius: var(--radius-lg);
+  max-width: 400px;
+  width: 90%;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-16);
+  color: var(--color-text);
+}
+
+.form-group {
+  margin-bottom: var(--space-16);
+}
+
+.form-label {
+  display: block;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: var(--space-8);
+  color: var(--color-text);
+}
+
+.form-input {
+  width: 100%;
+  padding: var(--space-10);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-base);
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-focus-ring);
+}
+
+.modal-buttons {
+  display: flex;
+  gap: var(--space-12);
+  margin-top: var(--space-20);
+}
+
+.btn {
+  flex: 1;
+  padding: var(--space-10) var(--space-16);
+  border: none;
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+}
+
+.btn-secondary {
+  background: var(--color-secondary);
+  color: var(--color-text);
+}
+
+.btn-secondary:hover {
+  background: var(--color-secondary-hover);
+}
+
+/* Navigation Controls */
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-20) var(--space-32);
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.nav-button {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border: none;
+  padding: var(--space-12) var(--space-24);
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard);
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.nav-button:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.nav-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.slide-counter {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+}
+
+.dot-indicators {
+  display: flex;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.dot.active {
+  background: var(--color-primary);
+  width: 24px;
+  border-radius: var(--radius-full);
+}
+
+/* Title Slide Special Styling */
+.title-slide .slide-content {
+  text-align: center;
+  padding: var(--space-32) var(--space-24);
+  background: linear-gradient(135deg, var(--color-bg-1) 0%, var(--color-bg-8) 100%);
+}
+
+.title-slide .slide-title {
+  font-size: 48px;
+  margin-bottom: var(--space-24);
+}
+
+.title-slide .slide-subtitle {
+  font-size: var(--font-size-2xl);
+  margin-bottom: 0;
+}
+
+.title-emoji {
+  font-size: 80px;
+  margin-bottom: var(--space-24);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .slide-wrapper {
+    padding: var(--space-16);
+  }
+
+  .slide-content {
+    padding: var(--space-20);
+  }
+
+  .slide-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .title-slide .slide-title {
+    font-size: 36px;
+  }
+
+  .features-grid,
+  .use-cases-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navigation {
+    padding: var(--space-16);
+  }
+
+  .messenger-mockup {
+    border-width: 4px;
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        <div class="slide-wrapper">
+            <!-- Slide 1: Title -->
+            <div class="slide active title-slide" data-slide="1">
+                <div class="slide-content">
+                    <div class="title-emoji">💬</div>
+                    <h1 class="slide-title">Santhipu: Mini Groups Feature</h1>
+                    <p class="slide-subtitle">Organize Your Group Chats Effortlessly</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: What is Santhipu -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h1 class="slide-title">What is Santhipu?</h1>
+                    <p class="slide-description">
+                        Santhipu is an advanced feature designed for group messaging platforms which allows users to create mini groups or sub-groups within a main group chat. This helps users organize discussions on specific topics and manage group conversations more effectively.
+                    </p>
+                    <div style="text-align: center; margin-top: var(--space-32);">
+                        <div style="font-size: 120px;">🎯</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Key Features -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h1 class="slide-title">Key Features</h1>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">📁</div>
+                            <div class="feature-text">Create mini groups for specific topics inside a main group</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🔐</div>
+                            <div class="feature-text">Only group admins or users with permission can create mini groups</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎨</div>
+                            <div class="feature-text">Mini groups can have custom names, notifications, and visibility durations</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🗑️</div>
+                            <div class="feature-text">Admins and creators can delete the mini group anytime</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">💬</div>
+                            <div class="feature-text">Members can chat privately in the mini group for long periods</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">👁️</div>
+                            <div class="feature-text">Only group admins can see who is online in each mini group</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">✂️</div>
+                            <div class="feature-text">Easily split discussions without creating more groups</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🔒</div>
+                            <div class="feature-text">Offers privacy for sensitive topics or selected members</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🟢</div>
+                            <div class="feature-text">Displays active mini chats at the top with green indicator</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Why Use This Feature -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h1 class="slide-title">Why Use This Feature?</h1>
+                    <ul class="benefits-list">
+                        <li class="benefit-item">
+                            <div class="benefit-icon">⚡</div>
+                            <div class="benefit-text">Quickly access past topic discussions without endless scrolling</div>
+                        </li>
+                        <li class="benefit-item">
+                            <div class="benefit-icon">📊</div>
+                            <div class="benefit-text">Manage multiple conversation topics easily</div>
+                        </li>
+                        <li class="benefit-item">
+                            <div class="benefit-icon">📎</div>
+                            <div class="benefit-text">Prevent important files from getting lost in main group chats</div>
+                        </li>
+                        <li class="benefit-item">
+                            <div class="benefit-icon">🚫</div>
+                            <div class="benefit-text">Avoid creating duplicate groups with the same members</div>
+                        </li>
+                        <li class="benefit-item">
+                            <div class="benefit-icon">🤝</div>
+                            <div class="benefit-text">Enable private discussions among selected participants</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Slide 5: Mobile Messenger Mockup -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h1 class="slide-title">Mobile Messenger Mockup</h1>
+                    <p class="slide-description">See how mini groups appear in a real messenger interface. Click on mini groups to select them!</p>
+                    
+                    <div class="messenger-mockup">
+                        <div class="messenger-header">
+                            <div class="messenger-header-left">
+                                <span class="back-button">←</span>
+                                <div class="group-info">
+                                    <h3>Class Group 2025</h3>
+                                    <p>28 members</p>
+                                </div>
+                            </div>
+                            <div class="messenger-header-right">⋮</div>
+                        </div>
+                        
+                        <div class="mini-groups-section">
+                            <div class="mini-groups-title">Mini Groups</div>
+                            <div class="mini-groups-list" id="miniGroupsList">
+                                <div class="mini-group-chip" data-group="Math" data-active="true">
+                                    <span class="active-indicator"></span>
+                                    <span class="mini-group-name">Math</span>
+                                    <span class="mini-group-count">(12)</span>
+                                </div>
+                                <div class="mini-group-chip" data-group="Science" data-active="true">
+                                    <span class="active-indicator"></span>
+                                    <span class="mini-group-name">Science</span>
+                                    <span class="mini-group-count">(15)</span>
+                                </div>
+                                <div class="mini-group-chip" data-group="General" data-active="false">
+                                    <span class="mini-group-name">General</span>
+                                    <span class="mini-group-count">(28)</span>
+                                </div>
+                                <div class="mini-group-chip" data-group="Project" data-active="true">
+                                    <span class="active-indicator"></span>
+                                    <span class="mini-group-name">Project</span>
+                                    <span class="mini-group-count">(8)</span>
+                                </div>
+                                <div class="mini-group-chip" data-group="Resources" data-active="false">
+                                    <span class="mini-group-name">Resources</span>
+                                    <span class="mini-group-count">(20)</span>
+                                </div>
+                            </div>
+                            <button class="create-mini-group-btn" id="createMiniGroupBtn">+ Create New Mini Group</button>
+                        </div>
+                        
+                        <div class="chat-area" id="chatArea">
+                            <div class="chat-message">
+                                <div class="message-sender">John</div>
+                                <div class="message-text">Hey everyone! Ready for today's discussion?</div>
+                                <div class="message-time">10:30 AM</div>
+                            </div>
+                            <div class="chat-message sent">
+                                <div class="message-sender">You</div>
+                                <div class="message-text">Yes, let's start!</div>
+                                <div class="message-time">10:32 AM</div>
+                            </div>
+                            <div class="chat-message">
+                                <div class="message-sender">Sarah</div>
+                                <div class="message-text">I've uploaded the notes in the Resources mini group 📚</div>
+                                <div class="message-time">10:35 AM</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Use Cases -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h1 class="slide-title">Use Cases</h1>
+                    <div class="use-cases-grid">
+                        <div class="use-case-card">
+                            <div class="use-case-icon">🎓</div>
+                            <h3 class="use-case-title">School &amp; College</h3>
+                            <p class="use-case-description">Split groups by subjects for easy management</p>
+                        </div>
+                        <div class="use-case-card">
+                            <div class="use-case-icon">📊</div>
+                            <h3 class="use-case-title">Project Teams</h3>
+                            <p class="use-case-description">Manage workstreams and tasks separately</p>
+                        </div>
+                        <div class="use-case-card">
+                            <div class="use-case-icon">👨‍👩‍👧‍👦</div>
+                            <h3 class="use-case-title">Family Groups</h3>
+                            <p class="use-case-description">Create private chats for planning</p>
+                        </div>
+                        <div class="use-case-card">
+                            <div class="use-case-icon">💼</div>
+                            <h3 class="use-case-title">Business Communication</h3>
+                            <p class="use-case-description">Organize by teams, topics, or announcements</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Admin Controls -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h1 class="slide-title">Admin Controls</h1>
+                    <ul class="admin-list">
+                        <li class="admin-item">
+                            <div class="admin-icon">⚙️</div>
+                            <div class="admin-text">Create and manage mini groups</div>
+                        </li>
+                        <li class="admin-item">
+                            <div class="admin-icon">🔑</div>
+                            <div class="admin-text">Set permissions and privacy levels</div>
+                        </li>
+                        <li class="admin-item">
+                            <div class="admin-icon">👥</div>
+                            <div class="admin-text">View online status of members in mini groups</div>
+                        </li>
+                        <li class="admin-item">
+                            <div class="admin-icon">🗑️</div>
+                            <div class="admin-text">Delete mini groups anytime</div>
+                        </li>
+                        <li class="admin-item">
+                            <div class="admin-icon">🔔</div>
+                            <div class="admin-text">Control notifications and visibility settings</div>
+                        </li>
+                        <li class="admin-item">
+                            <div class="admin-icon">👤</div>
+                            <div class="admin-text">Assign moderators to mini groups</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Slide 8: Summary -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h1 class="slide-title">Summary &amp; Key Benefits</h1>
+                    <div class="summary-box">
+                        <p class="summary-text">
+                            Santhipu revolutionizes group messaging by providing organized, efficient communication without creating duplicate groups. Perfect for schools, businesses, and communities.
+                        </p>
+                        <ul class="key-points">
+                            <li class="key-point">
+                                <span class="key-point-icon">✅</span>
+                                <span class="key-point-text">Eliminates message fragmentation</span>
+                            </li>
+                            <li class="key-point">
+                                <span class="key-point-icon">✅</span>
+                                <span class="key-point-text">Improves organization and accessibility</span>
+                            </li>
+                            <li class="key-point">
+                                <span class="key-point-icon">✅</span>
+                                <span class="key-point-text">Maintains privacy and control</span>
+                            </li>
+                            <li class="key-point">
+                                <span class="key-point-icon">✅</span>
+                                <span class="key-point-text">Reduces group redundancy</span>
+                            </li>
+                            <li class="key-point">
+                                <span class="key-point-icon">✅</span>
+                                <span class="key-point-text">Enhances user experience</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="navigation">
+            <button class="nav-button" id="prevBtn" disabled>
+                <span>←</span>
+                <span>Previous</span>
+            </button>
+            
+            <div style="display: flex; align-items: center; gap: var(--space-20);">
+                <div class="slide-counter" id="slideCounter">1 / 8</div>
+                <div class="dot-indicators" id="dotIndicators">
+                    <div class="dot active" data-slide="1"></div>
+                    <div class="dot" data-slide="2"></div>
+                    <div class="dot" data-slide="3"></div>
+                    <div class="dot" data-slide="4"></div>
+                    <div class="dot" data-slide="5"></div>
+                    <div class="dot" data-slide="6"></div>
+                    <div class="dot" data-slide="7"></div>
+                    <div class="dot" data-slide="8"></div>
+                </div>
+            </div>
+            
+            <button class="nav-button" id="nextBtn">
+                <span>Next</span>
+                <span>→</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal for Creating Mini Group -->
+    <div class="modal" id="createMiniGroupModal">
+        <div class="modal-content">
+            <h2 class="modal-title">Create New Mini Group</h2>
+            <form id="miniGroupForm">
+                <div class="form-group">
+                    <label class="form-label" for="groupName">Group Name</label>
+                    <input type="text" id="groupName" class="form-input" placeholder="e.g., Physics" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="groupDescription">Description (Optional)</label>
+                    <input type="text" id="groupDescription" class="form-input" placeholder="Brief description">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="groupPrivacy">Privacy</label>
+                    <select id="groupPrivacy" class="form-input">
+                        <option value="public">Public - All members can join</option>
+                        <option value="private">Private - Invitation only</option>
+                    </select>
+                </div>
+                <div class="modal-buttons">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Create</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Slide navigation state
+        let currentSlide = 1;
+        const totalSlides = 8;
+
+        // Get DOM elements
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const slideCounter = document.getElementById('slideCounter');
+        const dots = document.querySelectorAll('.dot');
+        const modal = document.getElementById('createMiniGroupModal');
+        const createMiniGroupBtn = document.getElementById('createMiniGroupBtn');
+        const cancelBtn = document.getElementById('cancelBtn');
+        const miniGroupForm = document.getElementById('miniGroupForm');
+        const miniGroupsList = document.getElementById('miniGroupsList');
+
+        // Update slide display
+        function updateSlide() {
+            slides.forEach((slide, index) => {
+                slide.classList.remove('active');
+                if (index === currentSlide - 1) {
+                    slide.classList.add('active');
+                }
+            });
+
+            // Update counter
+            slideCounter.textContent = `${currentSlide} / ${totalSlides}`;
+
+            // Update dots
+            dots.forEach((dot, index) => {
+                dot.classList.remove('active');
+                if (index === currentSlide - 1) {
+                    dot.classList.add('active');
+                }
+            });
+
+            // Update button states
+            prevBtn.disabled = currentSlide === 1;
+            nextBtn.disabled = currentSlide === totalSlides;
+        }
+
+        // Navigate to specific slide
+        function goToSlide(slideNumber) {
+            if (slideNumber >= 1 && slideNumber <= totalSlides) {
+                currentSlide = slideNumber;
+                updateSlide();
+            }
+        }
+
+        // Event listeners for navigation buttons
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 1) {
+                currentSlide--;
+                updateSlide();
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < totalSlides) {
+                currentSlide++;
+                updateSlide();
+            }
+        });
+
+        // Event listeners for dot indicators
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const slideNum = parseInt(dot.getAttribute('data-slide'));
+                goToSlide(slideNum);
+            });
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft' && currentSlide > 1) {
+                currentSlide--;
+                updateSlide();
+            } else if (e.key === 'ArrowRight' && currentSlide < totalSlides) {
+                currentSlide++;
+                updateSlide();
+            }
+        });
+
+        // Mini group chip interaction
+        const miniGroupChips = document.querySelectorAll('.mini-group-chip');
+        miniGroupChips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                // Remove selected class from all chips
+                miniGroupChips.forEach(c => c.classList.remove('selected'));
+                // Add selected class to clicked chip
+                chip.classList.add('selected');
+                
+                // Update chat area to show selected mini group
+                const groupName = chip.getAttribute('data-group');
+                const chatArea = document.getElementById('chatArea');
+                chatArea.innerHTML = `
+                    <div class="chat-message">
+                        <div class="message-sender">Admin</div>
+                        <div class="message-text">Welcome to ${groupName} mini group! 👋</div>
+                        <div class="message-time">Now</div>
+                    </div>
+                    <div class="chat-message">
+                        <div class="message-sender">Member</div>
+                        <div class="message-text">This is a dedicated space for ${groupName} discussions.</div>
+                        <div class="message-time">Now</div>
+                    </div>
+                `;
+            });
+        });
+
+        // Modal functionality
+        createMiniGroupBtn.addEventListener('click', () => {
+            modal.classList.add('active');
+        });
+
+        cancelBtn.addEventListener('click', () => {
+            modal.classList.remove('active');
+            miniGroupForm.reset();
+        });
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('active');
+                miniGroupForm.reset();
+            }
+        });
+
+        // Handle form submission
+        miniGroupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const groupName = document.getElementById('groupName').value;
+            const groupPrivacy = document.getElementById('groupPrivacy').value;
+            
+            // Create new mini group chip
+            const newChip = document.createElement('div');
+            newChip.className = 'mini-group-chip';
+            newChip.setAttribute('data-group', groupName);
+            newChip.setAttribute('data-active', 'false');
+            newChip.innerHTML = `
+                <span class="mini-group-name">${groupName}</span>
+                <span class="mini-group-count">(0)</span>
+            `;
+            
+            // Add click event to new chip
+            newChip.addEventListener('click', () => {
+                document.querySelectorAll('.mini-group-chip').forEach(c => c.classList.remove('selected'));
+                newChip.classList.add('selected');
+                
+                const chatArea = document.getElementById('chatArea');
+                chatArea.innerHTML = `
+                    <div class="chat-message">
+                        <div class="message-sender">Admin</div>
+                        <div class="message-text">Welcome to ${groupName} mini group! 👋</div>
+                        <div class="message-time">Now</div>
+                    </div>
+                    <div class="chat-message">
+                        <div class="message-sender">System</div>
+                        <div class="message-text">This mini group has been created successfully. Privacy: ${groupPrivacy}</div>
+                        <div class="message-time">Now</div>
+                    </div>
+                `;
+            });
+            
+            // Add to list
+            miniGroupsList.appendChild(newChip);
+            
+            // Close modal and reset form
+            modal.classList.remove('active');
+            miniGroupForm.reset();
+        });
+
+        // Initialize
+        updateSlide();
+    </script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+                             http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <!-- ==================== APPLICATION INFO ==================== -->
+    <display-name>SearchingFile - Enterprise Application</display-name>
+
+    <!-- ==================== SECURITY FILTERS ==================== -->
+
+    <!-- NEW: Authentication & Authorization Filter (Enterprise Version) -->
+    <filter>
+        <filter-name>AuthenticationFilter</filter-name>
+        <filter-class>org.zoho.searching.security.filter.AuthenticationFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthenticationFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+        <dispatcher>REQUEST</dispatcher>
+    </filter-mapping>
+
+    <!-- ==================== NEW ENTERPRISE SERVLETS ==================== -->
+
+    <!-- Authentication Servlets -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>org.zoho.searching.presentation.servlet.auth.LoginServlet</servlet-class>
+        <init-param>
+            <param-name>description</param-name>
+            <param-value>Enterprise login servlet with service layer</param-value>
+        </init-param>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>org.zoho.searching.presentation.servlet.auth.LogoutServlet</servlet-class>
+        <load-on-startup>2</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+    <!-- Search Servlets -->
+    <servlet>
+        <servlet-name>SearchServlet</servlet-name>
+        <servlet-class>org.zoho.searching.presentation.servlet.search.SearchServlet</servlet-class>
+        <init-param>
+            <param-name>description</param-name>
+            <param-value>Enterprise search servlet with repository layer</param-value>
+        </init-param>
+        <load-on-startup>3</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SearchServlet</servlet-name>
+        <url-pattern>/search</url-pattern>
+    </servlet-mapping>
+
+    <!-- ==================== OLD SERVLETS (KEEP DURING MIGRATION) ==================== -->
+
+    <!-- Old Login Controller - KEEP UNTIL NEW VERSION VERIFIED -->
+    <!-- Uncomment to disable old servlet:
+    <servlet>
+        <servlet-name>LoginServletController</servlet-name>
+        <servlet-class>org.zoho.searching.controller.LoginServletController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServletController</servlet-name>
+        <url-pattern>/login-old</url-pattern>
+    </servlet-mapping>
+    -->
+
+    <!-- Old Search Controller - KEEP UNTIL NEW VERSION VERIFIED -->
+    <!-- Uncomment to disable old servlet:
+    <servlet>
+        <servlet-name>SearchController</servlet-name>
+        <servlet-class>org.zoho.searching.controller.SearchController</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SearchController</servlet-name>
+        <url-pattern>/search-old</url-pattern>
+    </servlet-mapping>
+    -->
+
+    <!-- ==================== JSP PAGES ==================== -->
+
+    <servlet>
+        <servlet-name>jsp</servlet-name>
+        <servlet-class>org.apache.jasper.servlet.JspServlet</servlet-class>
+        <init-param>
+            <param-name>fork</param-name>
+            <param-value>false</param-value>
+        </init-param>
+    </servlet>
+
+    <!-- ==================== DEFAULT SERVLET ==================== -->
+
+    <servlet>
+        <servlet-name>default</servlet-name>
+        <servlet-class>org.apache.catalina.servlets.DefaultServlet</servlet-class>
+    </servlet>
+
+    <!-- ==================== WELCOME FILES ==================== -->
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- ==================== ERROR HANDLING ==================== -->
+
+    <error-page>
+        <error-code>404</error-code>
+        <location>/error/404.jsp</location>
+    </error-page>
+
+    <error-page>
+        <error-code>500</error-code>
+        <location>/error/500.jsp</location>
+    </error-page>
+
+    <!-- ==================== SESSION CONFIGURATION ==================== -->
+
+    <session-config>
+        <!-- 30 minutes timeout -->
+        <cookie-config>
+            <http-only>true</http-only>
+            <secure>true</secure>
+            <path>/</path>
+        </cookie-config>
+        <timeout>30</timeout>
+    </session-config>
+
+    <!-- ==================== MULTIPART FILE UPLOAD ==================== -->
+
+    <multipart-config>
+        <!-- 50 MB max file size -->
+        <max-file-size>52428800</max-file-size>
+        <!-- 200 MB max request size -->
+        <max-request-size>209715200</max-request-size>
+    </multipart-config>
+
+    <!-- ==================== SECURITY CONSTRAINTS ==================== -->
+
+    <!-- Force HTTPS for protected resources -->
+    <security-constraint>
+        <web-resource-collection>
+            <web-resource-name>Protected Area</web-resource-name>
+            <url-pattern>/dashboard.jsp</url-pattern>
+            <url-pattern>/admin.jsp</url-pattern>
+            <url-pattern>/search</url-pattern>
+            <url-pattern>/upload</url-pattern>
+            <http-method>GET</http-method>
+            <http-method>POST</http-method>
+        </web-resource-collection>
+        <user-data-constraint>
+            <!-- CONFIDENTIAL = HTTPS required -->
+            <transport-guarantee>CONFIDENTIAL</transport-guarantee>
+        </user-data-constraint>
+    </security-constraint>
+
+    <!-- ==================== ADDITIONAL CONFIGURATION ==================== -->
+
+    <!-- Encoding filter (for UTF-8) -->
+    <filter>
+        <filter-name>EncodingFilter</filter-name>
+        <filter-class>org.springframework.web.filter.CharacterEncodingFilter</filter-class>
+        <init-param>
+            <param-name>encoding</param-name>
+            <param-value>UTF-8</param-value>
+        </init-param>
+        <init-param>
+            <param-name>forceEncoding</param-name>
+            <param-value>true</param-value>
+        </init-param>
+    </filter>
+    <filter-mapping>
+        <filter-name>EncodingFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+</web-app>
+

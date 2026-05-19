@@ -1,0 +1,1027 @@
+{
+  "ci_attributes" : [
+    {
+      "name": "udf_business_impact",
+      "display_name": "Business Impact",
+      "category": {
+        "name": "cmdb"
+      },
+      "fk_constraint": "restrict",
+      "reference_entity": {
+        "name": "impact"
+      },
+      "field_type": "Pick List"
+    },
+    {
+      "name": "udf_managed_by",
+      "display_name": "Managed By",
+      "category": {
+        "name": "cmdb"
+      },
+      "fk_constraint": "restrict",
+      "reference_entity": {
+        "name": "user"
+      },
+      "field_type": "Pick List"
+    },
+    {
+      "name": "udf_owned_by",
+      "display_name": "Owned By",
+      "category": {
+        "name": "cmdb"
+      },
+      "fk_constraint": "restrict",
+      "reference_entity": {
+        "name": "user"
+      },
+      "field_type": "Pick List"
+    },
+    {
+      "name": "udf_nick_name",
+      "display_name": "Nick Name",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Single Line"
+    },
+    {
+      "name": "udf_employee_id",
+      "display_name": "Employee ID",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Single Line"
+    },
+    {
+      "name": "udf_contact_number",
+      "display_name": "Contact Number",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Phone"
+    },
+    {
+      "name": "udf_email",
+      "display_name": "Email",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Email"
+    },
+    {
+      "name": "udf_gender",
+      "display_name": "Gender",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Pick List",
+      "options":[
+        {
+          "name":"Male"
+        },
+        {
+          "name":"Female"
+        }
+      ]
+    },
+    {
+      "name": "udf_domain",
+      "display_name": "Domain",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Single Line"
+    },
+    {
+      "name": "udf_place",
+      "display_name": "Place",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Single Line"
+    },
+    {
+      "name": "udf_group_email",
+      "display_name": "Group Email",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Email"
+    },
+    {
+      "name": "udf_manager",
+      "display_name": "Manager",
+      "category": {
+        "name": "cmdb"
+      },
+      "fk_constraint": "restrict",
+      "reference_entity": {
+        "name": "user"
+      },
+      "field_type": "Pick List"
+    },
+    {
+      "name": "udf_status",
+      "display_name": "Status",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Pick List",
+      "options": [
+        {
+          "name": "Approved"
+        },
+        {
+          "name": "Draft"
+        },
+        {
+          "name": "Unapproved"
+        }
+      ]
+    },
+    {
+      "name": "udf_service_support_hours",
+      "display_name": "Service Support Hours",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Single Line"
+    },
+    {
+      "name": "udf_department_head",
+      "display_name": "Department Head",
+      "category": {
+        "name": "cmdb"
+      },
+      "field_type": "Pick List",
+      "fk_constraint": "restrict",
+      "reference_entity": {
+        "name": "user"
+      }
+    }
+  ],
+  "icon" : [
+    {
+      "name" : "Accesspoint.svg",
+      "path" : "../custom/citypeimages/Accesspoint.svg",
+      "size" : "2218",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Bridge.svg",
+      "path" : "../custom/citypeimages/Bridge.svg",
+      "size" : "2598",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "CMDB.svg",
+      "path" : "../custom/citypeimages/CMDB.svg",
+      "size" : "2979",
+      "ci_type": [
+        "cmdb",
+        "cmdb_support_group"
+      ]
+    },
+    {
+      "name" : "Converter.svg",
+      "path" : "../custom/citypeimages/Converter.svg",
+      "size" : "1926",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Firewall.svg",
+      "path" : "../custom/citypeimages/Firewall.svg",
+      "size" : "2289",
+      "ci_type": [
+      ]
+    },
+    {
+      "name" : "Gateway.svg",
+      "path" : "../custom/citypeimages/Gateway.svg",
+      "size" : "2195",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Hub.svg",
+      "path" : "../custom/citypeimages/Hub.svg",
+      "size" : "2017",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Multiplexer.svg",
+      "path" : "../custom/citypeimages/Multiplexer.svg",
+      "size" : "2237",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Repeater.svg",
+      "path" : "../custom/citypeimages/Repeater.svg",
+      "size" : "2049",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Router.svg",
+      "path" : "../custom/citypeimages/Router.svg",
+      "size" : "25522",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Switch.svg",
+      "path" : "../custom/citypeimages/Switch.svg",
+      "size" : "2015",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Analytical.svg",
+      "path" : "../custom/citypeimages/Analytical.svg",
+      "size" : "2448",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Billing.svg",
+      "path" : "../custom/citypeimages/Billing.svg",
+      "size" : "2493",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Clientsupport.svg",
+      "path" : "../custom/citypeimages/Clientsupport.svg",
+      "size" : "1974",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "DataCenter.svg",
+      "path" : "../custom/citypeimages/DataCenter.svg",
+      "size" : "3404",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Documents.svg",
+      "path" : "../custom/citypeimages/Documents.svg",
+      "size" : "2044",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Infrastructure.svg",
+      "path" : "../custom/citypeimages/Infrastructure.svg",
+      "size" : "1452",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "People.svg",
+      "path" : "../custom/citypeimages/People.svg",
+      "size" : "1886",
+      "ci_type": [
+        "cmdb_people"
+      ]
+    },
+    {
+      "name" : "Productivity.svg",
+      "path" : "../custom/citypeimages/Productivity.svg",
+      "size" : "2371",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Rack.svg",
+      "path" : "../custom/citypeimages/Rack.svg",
+      "size" : "1684",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Repair.svg",
+      "path" : "../custom/citypeimages/Repair.svg",
+      "size" : "3361",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Sale.svg",
+      "path" : "../custom/citypeimages/Sale.svg",
+      "size" : "1977",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Service.svg",
+      "path" : "../custom/citypeimages/Service.svg",
+      "size" : "2452",
+      "ci_type": [
+        "cmdb_service",
+        "cmdb_business_service",
+        "cmdb_it_service"
+      ]
+    },
+    {
+      "name" : "Site.svg",
+      "path" : "../custom/citypeimages/Site.svg",
+      "size" : "1854",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Team.svg",
+      "path" : "../custom/citypeimages/Team.svg",
+      "size" : "1782",
+      "ci_type": [
+        "cmdb_department"
+      ]
+    },
+    {
+      "name" : "Application.svg",
+      "path" : "../custom/citypeimages/Application.svg",
+      "size" : "1573",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "AppServer.svg",
+      "path" : "../custom/citypeimages/AppServer.svg",
+      "size" : "2188",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Database.svg",
+      "path" : "../custom/citypeimages/Database.svg",
+      "size" : "1493",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "FileServer.svg",
+      "path" : "../custom/citypeimages/FileServer.svg",
+      "size" : "1665",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "HardwCluster.svg",
+      "path" : "../custom/citypeimages/HardwCluster.svg",
+      "size" : "3213",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "MailServer.svg",
+      "path" : "../custom/citypeimages/MailServer.svg",
+      "size" : "2042",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Mainframes.svg",
+      "path" : "../custom/citypeimages/Mainframes.svg",
+      "size" : "1755",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "OpSystem.svg",
+      "path" : "../custom/citypeimages/OpSystem.svg",
+      "size" : "1838",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Server.svg",
+      "path" : "../custom/citypeimages/Server.svg",
+      "size" : "2065",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "SoftwCluster.svg",
+      "path" : "../custom/citypeimages/SoftwCluster.svg",
+      "size" : "1343",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "StorageDevice.svg",
+      "path" : "../custom/citypeimages/StorageDevice.svg",
+      "size" : "2750",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Virtualisation.svg",
+      "path" : "../custom/citypeimages/Virtualisation.svg",
+      "size" : "1473",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "WebServer.svg",
+      "path" : "../custom/citypeimages/WebServer.svg",
+      "size" : "2724",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Workstation.svg",
+      "path" : "../custom/citypeimages/Workstation.svg",
+      "size" : "1197",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "AI.svg",
+      "path" : "../custom/citypeimages/AI.svg",
+      "size" : "4396",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Automation.svg",
+      "path" : "../custom/citypeimages/Automation.svg",
+      "size" : "6349",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Computing.svg",
+      "path" : "../custom/citypeimages/Computing.svg",
+      "size" : "1166",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "DataSync.svg",
+      "path" : "../custom/citypeimages/DataSync.svg",
+      "size" : "1290",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Mobile.svg",
+      "path" : "../custom/citypeimages/Mobile.svg",
+      "size" : "1174",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Monitoring.svg",
+      "path" : "../custom/citypeimages/Monitoring.svg",
+      "size" : "1481",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Search.svg",
+      "path" : "../custom/citypeimages/Search.svg",
+      "size" : "2831",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Security.svg",
+      "path" : "../custom/citypeimages/Security.svg",
+      "size" : "1367",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Transaction.svg",
+      "path" : "../custom/citypeimages/Transaction.svg",
+      "size" : "1813",
+      "ci_type": [
+
+      ]
+    },
+    {
+      "name" : "Workflow.svg",
+      "path" : "../custom/citypeimages/Workflow.svg",
+      "size" : "1559",
+      "ci_type": [
+
+      ]
+    }
+  ],
+  "ci_types" : [
+    {
+      "api_plural_name": "cmdb",
+      "name": "cmdb",
+      "category": {
+        "name": "cmdb"
+      },
+      "status":{
+        "name": "published"
+      },
+      "description": "Global Configuration Item Type. Cannot be deleted",
+      "display_plural_name": "CMDB",
+      "display_name": "CMDB",
+      "fields": [
+        {
+          "name" : "name"
+        },
+        {
+          "name" : "description"
+        },
+        {
+          "name" : "site"
+        },
+        {
+          "name" : "status"
+        },
+        {
+          "name": "udf_business_impact"
+        },
+        {
+          "name": "udf_managed_by"
+        },
+        {
+          "name": "udf_owned_by"
+        }
+      ],
+      "layouts": [
+        {
+          "name": "CMDB",
+          "sections": [
+            {
+              "column_count": "2",
+              "name" : "CI Fields",
+              "position": {
+                "col": 1,
+                "row": 1
+              },
+              "collapsed_state": "collapsed",
+              "fields": [
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 1
+                  },
+                  "is_removable" : false,
+                  "mandatory": true,
+                  "name": "name",
+                  "primary_field" : true
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 1
+                  },
+                  "is_removable" : false,
+                  "name": "description"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 2
+                  },
+                  "is_removable" : false,
+                  "mandatory": false,
+                  "name": "site"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 2
+                  },
+                  "is_removable" : false,
+                  "mandatory": false,
+                  "name": "status"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 3
+                  },
+                  "mandatory": false,
+                  "name": "udf_business_impact"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 3
+                  },
+                  "mandatory": false,
+                  "name": "udf_managed_by"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 4
+                  },
+                  "mandatory": false,
+                  "name": "udf_owned_by"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": {
+        "name": "cmdb"
+      },
+      "api_plural_name": "cmdb_department",
+      "name": "cmdb_department",
+      "description": "Department",
+      "category": {
+        "name": "cmdb"
+      },
+      "display_plural_name": "Department",
+      "display_name": "Department",
+      "fields": [
+        {
+          "name": "udf_department_head"
+        }
+      ],
+      "layouts": [
+        {
+          "name": "Department",
+          "sections": [
+            {
+              "column_count": "2",
+              "name": "Department Detials",
+              "position": {
+                "col_size": 6,
+                "row_size": 1,
+                "col": 1,
+                "row": 1
+              },
+              "collapsed_state": "collapsed",
+              "fields": [
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 1
+                  },
+                  "mandatory": false,
+                  "name": "udf_department_head"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": {
+        "name": "cmdb"
+      },
+      "api_plural_name": "cmdb_service",
+      "name": "cmdb_service",
+      "description": "Services that handles critical Requests",
+      "category": {
+        "name": "cmdb"
+      },
+      "display_plural_name": "Service",
+      "display_name": "Service",
+      "fields": [
+        {
+          "name": "udf_status"
+        },
+        {
+          "name": "udf_service_support_hours"
+        }
+      ],
+      "layouts": [
+        {
+          "name": "Service",
+          "sections": [
+            {
+              "column_count": "2",
+              "name": "Service",
+              "position": {
+                "col_size": 6,
+                "row_size": 1,
+                "col": 1,
+                "row": 1
+              },
+              "collapsed_state": "collapsed",
+              "fields": [
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 1
+                  },
+                  "mandatory": false,
+                  "name": "udf_status"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 1
+                  },
+                  "mandatory": false,
+                  "name": "udf_service_support_hours"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": {
+        "name": "cmdb_service"
+      },
+      "api_plural_name": "cmdb_business_service",
+      "name": "cmdb_business_service",
+      "description": "Services that handles critical buisness requests",
+      "category": {
+        "name": "cmdb"
+      },
+      "display_plural_name": "Business Service",
+      "display_name": "Business Service",
+      "fields": [],
+      "layouts": [
+        {
+          "name": "Business Service",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "parent": {
+        "name": "cmdb_service"
+      },
+      "api_plural_name": "cmdb_it_service",
+      "name": "cmdb_it_service",
+      "description": "Services that handles critical IT requests",
+      "category": {
+        "name": "cmdb"
+      },
+      "display_plural_name": "IT Service",
+      "display_name": "IT Service",
+      "fields": [],
+      "layouts": [
+        {
+          "name": "IT Service",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "parent": {
+        "name": "cmdb"
+      },
+      "api_plural_name": "cmdb_support_group",
+      "name": "cmdb_support_group",
+      "description": "Groups that handles critical queries from various configuration items",
+      "category": {
+        "name": "cmdb"
+      },
+      "display_plural_name": "Support Group",
+      "display_name": "Support Group",
+      "fields": [
+        {
+          "name": "udf_group_email"
+        },
+        {
+          "name": "udf_manager"
+        }
+      ],
+      "layouts": [
+        {
+          "name": "Support Group",
+          "sections": [
+            {
+              "column_count": "2",
+              "name": "Support Group",
+              "position": {
+                "col_size": 6,
+                "row_size": 1,
+                "col": 1,
+                "row": 1
+              },
+              "collapsed_state": "collapsed",
+              "fields": [
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 1
+                  },
+                  "mandatory": false,
+                  "name": "udf_group_email"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 1
+                  },
+                  "mandatory": false,
+                  "name": "udf_manager"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": {
+        "name": "cmdb"
+      },
+      "api_plural_name": "cmdb_people",
+      "name": "cmdb_people",
+      "can_be_referred": true,
+      "description": "People who manage / maintain critical configuration items",
+      "category": {
+        "name": "cmdb"
+      },
+      "display_plural_name": "People",
+      "display_name": "People",
+      "fields": [
+        {
+          "name": "udf_nick_name"
+        },
+        {
+          "name": "udf_employee_id"
+        },
+        {
+          "name": "udf_contact_number"
+        },
+        {
+          "name": "udf_email"
+        },
+        {
+          "name": "udf_gender"
+        },
+        {
+          "name": "udf_domain"
+        },
+        {
+          "name": "udf_place"
+        }
+      ],
+      "layouts": [
+        {
+          "name": "People",
+          "sections": [
+            {
+              "column_count": "2",
+              "name": "People",
+              "position": {
+                "col_size": 6,
+                "row_size": 1,
+                "col": 1,
+                "row": 1
+              },
+              "collapsed_state": "collapsed",
+              "fields": [
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 1
+                  },
+                  "mandatory": false,
+                  "name": "udf_nick_name"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 1
+                  },
+                  "mandatory": false,
+                  "name": "udf_employee_id"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 2
+                  },
+                  "mandatory": false,
+                  "name": "udf_contact_number"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 2
+                  },
+                  "mandatory": false,
+                  "name": "udf_email"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 3
+                  },
+                  "mandatory": false,
+                  "name": "udf_gender"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 2,
+                    "row": 3
+                  },
+                  "mandatory": false,
+                  "name": "udf_domain"
+                },
+                {
+                  "position": {
+                    "col_size": 6,
+                    "row_size": 1,
+                    "col": 1,
+                    "row": 4
+                  },
+                  "mandatory": false,
+                  "name": "udf_place"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ci_attributes_after_citype_add":[]
+}

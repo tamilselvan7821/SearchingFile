@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="46d9f85d-c5d0-4339-b095-4e490b68f146" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../Find.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Find.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/com/card/cricket/StartFlow.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/match/FirstInnings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/match/Match.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/match/SecondInnings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/match/Show.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/players/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/random/Random.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Csk.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Dc.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Kkr.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Lsg.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Mi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Rcb.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Rr.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Srh.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Cricket_Score_Card/src/teams/Team.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Game2048.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Game2048/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/.idea/libraries/servlet.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/src/My.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/src/success.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/Login/src/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/src/main/java/com/example/demo/HelloApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/src/main/java/com/example/demo/HelloResource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/demo/src/main/resources/META-INF/beans.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/src/com/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/src/com/Scooter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/javastudy/src/com/Vechile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/.idea/libraries/jakarta_jakartaee_api_11_0_0.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/RegisterForm.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/book.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/campaign.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/creator.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/crm.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/css/register.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/desk.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/face.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/foot.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/insta.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/logo2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/sucessBackground.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/x.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/images/youtube.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/js/registerJs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/mail.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/WebContent/success.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/src/com/zoho/project/dao/Dao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/src/com/zoho/project/models/Students.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../IdeaProjects/zohocommuntity/src/com/zoho/project/servlets/MailServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AiChatApp/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AiChatApp/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AiChatApp/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AiChatApp/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AiChatApp/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AiChatApp/src/main/webapp/index.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ChatApplication/src/main/webapp/index.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ElectionUpdate/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ElectionUpdate/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ElectionUpdate/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ElectionUpdate/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ElectionUpdate/src/main/java/org/tamil/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ElectionUpdate/src/test/java/org/tamil/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Interview_test/Interview_test.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MiniProjects/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MiniProjects/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MiniProjects/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MiniProjects/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MiniProjects/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MiniProjects/src/main/webapp/index.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/src/main/java/org/tamil/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../StudentManagement/src/test/java/org/tamil/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Tamil selvan.M/src/questions/Feb13.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/controller/DocumentDownloadController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/controller/DocumentViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/controller/LoginServletController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/controller/LogoutServletController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../javaProjects/registerationFormJava/.project" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../javaProjects/registerationFormJava/.settings/.jsdtscope" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../javaProjects/registerationFormJava/.settings/org.eclipse.wst.jsdt.ui.superType.container" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../javaProjects/registerationFormJava/.settings/org.eclipse.wst.jsdt.ui.superType.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../jsAssinment/Alien" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../jsAssinment/memelab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../jsons" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/AccountTransferServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/AccountTransferServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/AuthFilter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/AuthFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/BalanceServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/BalanceServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/BankProcessServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/BankProcessServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/Bank_users.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/Bank_users.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/DepositServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/DepositServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/Jdbc_con.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/Jdbc_con.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/LoginServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/LoginServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/LogoutServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/LogoutServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/Ministatement.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/Ministatement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/MinistatementServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/MinistatementServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/WithdrawServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/classes/WithdrawServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/WEB-INF/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/Welcome.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/SurandaiBank.com/signup.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/first/WEB-INF/classes/AuthFilter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/first/WEB-INF/classes/AuthFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/first/WEB-INF/classes/MyServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/first/WEB-INF/classes/MyServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/first/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/first/secure/success.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/ipmessage/WEB-INF/classes/IpTrack.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/ipmessage/WEB-INF/classes/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/ipmessage/WEB-INF/classes/ShowMessage.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/ipmessage/WEB-INF/classes/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/ipmessage/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/jspDemo/error.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/jspDemo/index.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/jspDemo/servlets.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/.idea/libraries/lib.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/WEB-INF/classes/Dao.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/WEB-INF/classes/MailServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/WEB-INF/classes/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/WEB-INF/classes/com/zoho/project/dao/Dao.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/WEB-INF/classes/com/zoho/project/servlets/MailServlet.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/book.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/campaign.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/creator.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/crm.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/css/register.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/desk.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/face.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/foot.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/insta.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/logo2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/sucessBackground.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/x.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/images/youtube.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/js/registerJs.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/lib/servlet.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/lib/sql.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/mail.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/regis.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/src/com/zoho/project/dao/Dao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/src/com/zoho/project/models/Students.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/src/com/zoho/project/serv/MailServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../myapps/regis/success.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/.classpath" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/.project" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/Queue/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/src/array/ArrayDeque.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/src/array/ArrayList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/src/array/List.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/ArrayList/src/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/src/com/queuemethod/Inbuilt.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Queue/src/com/queuemethod/QueueMethods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/src/com/stack/Stack.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../umasan/Stack/src/com/stack/StackMethods.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../IdeaProjects/Game2048/src/MainApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../IdeaProjects/Game2048/src/MainApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../IdeaProjects/Game2048/src/slides/SlideGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../IdeaProjects/Game2048/src/slides/SlideGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ArataiIntegrate/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../LuceneSearchJava/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../LuceneSearchJava/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tamil selvan.M/src/feb10questions/ProductElements.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Tamil selvan.M/src/feb10questions/ProductElements.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tamil selvan.M/src/feb11question/TripletZero.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Tamil selvan.M/src/feb11question/TripletZero.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tamil selvan.M/src/feb13questions/Questions.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/db/LuceneDb.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/dto/FileInfo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/dto/FileView.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/dto/TicketSearchResult.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/dto/User.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/documentview/DocumentDownload.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/documentview/DocumentView.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/login/LoginServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/logout/LogoutServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/security/AuthFilter.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/user/SearchController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/user/UserViewController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/classes/org/zoho/searching/features/usercredentials/UserCredentialController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/WEB-INF/web.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/dashboard.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_0.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_0.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_0.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_1.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_1.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_1.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_2.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_2.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_2.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_3.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_3.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_3.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_4.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_4.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_4.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_5.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_5.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_5.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_6.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_6.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_6.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_7.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_7.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_7.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_8.cfe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_8.cfs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/_8.si" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/lucene_index/segments_9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/dashboard.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/db/LuceneDb.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/dto/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/dto/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/documentview/DocumentDownload.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/documentview/DocumentView.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/login/LoginServlet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/logout/LogoutServlet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/security/AuthFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/security/AuthFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/user/SearchController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/controller/SearchController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/user/UserViewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/controller/UserViewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/zoho/searching/features/usercredentials/UserCredentialController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/zoho/searching/controller/UserCredentialController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uploads/2026/02/usr_123/58/2cc2ba63-faa5-4f65-b75a-f5b0f566d682_web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/uploads/2026/02/usr_123/58/2cc2ba63-faa5-4f65-b75a-f5b0f566d682_web.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../importantimages/IMG_20230428_133446(1).jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../importantimages/apache-tomcat-9.0.109.tar.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../importantimages/tamilselvan.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/../../importantimages/tamilselvan.pdf" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotChats">
+    <option name="panelChat">
+      <chat>
+        <option name="activeSessionId" value="5c64d245-b4dd-4089-8229-25d4555ec707" />
+        <option name="sessions">
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="b37fce12-164d-4c65-9eb9-434c39715ff4" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="status" value="Stopped" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="6d0a4a30-7f16-4bf7-9c38-2b4944219c7c" />
+            <option name="modeId" value="Ask" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="efc61506-33a8-48b0-9d47-58e9813aa7dd" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="status" value="Stopped" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="75ae96b5-f868-464c-816c-fae463510edd" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="cec772cd-ff74-4503-aab7-e02924f84364" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="9a1c9476-84cd-4cc9-9f29-dbdc23d4b5e9" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="807221f4-c0d4-4b1f-a691-0d27ae8d48ec" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="33aa1b4d-c470-476f-8399-ae3bb6e8c7dc" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="status" value="Completed" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="10643f3a-1fc2-4c17-807e-f78715a0d727" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="adfbcb5a-ffa0-4d52-b4a3-0dc409e110f5" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+          <session>
+            <option name="chatType" value="PANEL" />
+            <option name="id" value="5c64d245-b4dd-4089-8229-25d4555ec707" />
+            <option name="modeId" value="Agent" />
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+            <option name="targetType" value="LOCAL" />
+          </session>
+        </option>
+        <option name="type" value="PANEL" />
+      </chat>
+    </option>
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/home/tamilselvan/tamil/balasan/searchingfile" value="39Sdy8oGXOAocXBC96aSkJYzx7b" />
+    </persistenceIdMap>
+  </component>
+  <component name="CopilotUserSelectedChatMode">
+    <option name="chatModeId" value="Ask" />
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="agent-panel" value="Auto" />
+      <entry key="chat-panel" value="Auto" />
+    </selectedModels>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="39Sdy8oGXOAocXBC96aSkJYzx7b" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_family" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="LOCAL" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.LuceneDb.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.SearchingFile [clean,compile,-DskipTests].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.SearchingFile [package].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/tamilselvan/tamil/balasan/LuceneSearchJava&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/tamilselvan/tamil/balasan/SearchingFile/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/docs" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/WEB-INF/classes" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="LuceneDb" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.zoho.searching.db.LuceneDb" />
+      <module name="SearchingFile" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.zoho.searching.db.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.zoho.searching.Main" />
+      <module name="SearchingFile" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.zoho.searching.login.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.LuceneDb" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="46d9f85d-c5d0-4339-b095-4e490b68f146" name="Changes" comment="" />
+      <created>1770693658987</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770693658987</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

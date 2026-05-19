@@ -1,0 +1,51 @@
+Cleanup plan for markdown files in repository root
+
+Recommended files to KEEP (these are important for users and maintainers):
+
+- README.md
+  - Project overview and primary entrypoint for contributors.
+- IMPLEMENTATION_GUIDE.md
+  - Contains detailed implementation notes developers rely on.
+- DEPLOYMENT_CHECKLIST.md
+  - Important for ops and deploy steps.
+- QUICK_START.md
+  - Developer quick start instructions (useful for new contributors).
+- TESTING_GUIDE.md
+  - How to run tests and test expectations.
+- MIGRATION_GUIDE.md
+  - DB migration and upgrade steps that should be preserved.
+- FILE_INVENTORY.md
+  - Useful inventory of file locations and storage conventions.
+
+Suggested to ARCHIVE (not delete) or remove from repo root:
+
+The repository currently contains multiple architecture/refactor notes and visualization markdown files. These are useful for historical context but can clutter the root. Examples:
+- ARCHITECTURE_REFACTORING.md
+- ARCHITECTURE_VISUAL_GUIDE.md
+- CONTROLLER_REFACTORING_COMPLETE.md
+- CONTROLLER_REFACTORING_STATUS.md
+- EXECUTIVE_SUMMARY.md
+- REFACTORING_COMPLETE.md
+- REFACTORING_STRUCTURE_SEPARATION.md
+- REFACTORING_SUMMARY.md
+- VISUAL_STRUCTURE_GUIDE.md
+- REFACTORING_SUMMARY.md
+- ARCHITECTURE_REFACTORING.md
+
+What to do
+- Run `./scripts/cleanup_docs.sh` to perform a safe dry-run first.
+- To move non-essential files into `docs_archive/` run:
+
+  ./scripts/cleanup_docs.sh --apply
+
+- To permanently delete (not recommended) run:
+
+  ./scripts/cleanup_docs.sh --delete --yes
+
+Why archive instead of delete?
+- These files contain design rationale and historical decisions that may be useful later. Archiving keeps the repository root clean while preserving history.
+
+If you want, I can:
+- Run the cleanup (move files into `docs_archive/`) in this workspace for you.
+- Alternatively, update the whitelist to keep or remove additional files before archiving.
+
